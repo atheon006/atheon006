@@ -27,7 +27,7 @@ Je suis **Ready Kalonda**, alias **Athéon**, développeur à **Goma, en RD Cong
 <summary><b>English version</b></summary>
 <br>
 
-I’m **Ready Kalonda**, also known as **Athéon**, a developer based in **Goma, DR Congo**. I design and ship complete web and mobile applications: interface, database, security and deployment. What drives me is taking a real need, like the link between a school and parents or a marketplace for the shops in my city, and turning it into a product that works on an entry-level phone as well as on a desktop.
+I’m **Ready Kalonda**, also known as **Atheon**, a developer based in **Goma, DR Congo**. I design and ship complete web and mobile applications: interface, database, security and deployment. What drives me is taking a real need, like the link between a school and parents or a marketplace for the shops in my city, and turning it into a product that works on an entry-level phone as well as on a desktop.
 
 - **CTO of [ParentEcole](https://parentecole.web.app)**: the link between school and parents, in real time, on Android and the web.
 - **CTO of [XERA1](https://xera1.xyz)**: the platform where builders turn their progress into opportunities.
