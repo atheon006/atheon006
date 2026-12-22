@@ -15,3 +15,11 @@ TypeScript · React · Flutter · Tauri · Firebase · Supabase · Node.js
 Full-stack developer based in Goma, DR Congo, also known as **Atheon**. I design and ship web, mobile and desktop applications, from interface to infrastructure. CTO of ParentEcole and XERA1, co-founder of Objets perdus. Projects and case studies: [readykalonda.vercel.app](https://readykalonda.vercel.app).
 
 </details>
+
+<br>
+
+<p align="center">
+  <img src="assets/dev-lofi.webp" width="300" alt="Un développeur code devant son écran, son chat à côté de lui">
+</p>
+
+<!-- Animation « Young programmers working with computer » d’Abdul Latif (LottieFiles, licence Lottie Simple). -->
